@@ -1,2 +1,3 @@
 # Anthony-Williams-OKS
-My Personal repositry
+I am trying to learn some coding and play around with some ideas I have for MTG
+wish me luck. 
